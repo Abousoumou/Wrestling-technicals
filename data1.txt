@@ -1,0 +1,444 @@
+{
+  "Olympic Wrestling": [
+    {
+      "Greco-Roman Style": {
+        "main_controls": [
+          {
+            "name": "bras dessus-dessous fermé",
+            "picture": "control_1.png",
+            "description": "Mutuel controles bras dessus-dessous Fermé"
+          },
+             {
+            "name": "bras interieur",
+            "picture": "b-interior.png",
+            "description": "it's bras interieur control here"
+          },
+          {
+            "name": "bras exterior",
+            "picture": "1-dessous.png",
+            "description": "it'sa bras exterior controlhere over"
+          },
+          {
+            "name": "bras dessus-dessous fermé",
+            "picture": "control_1.png",
+            "description": "Mutuel controles bras dessus-dessous Fermé"
+          },
+             {
+            "name": "bras interieur",
+            "picture": "b-interior.png",
+            "description": "it's bras interieur control here"
+          },
+          {
+            "name": "bras exterior",
+            "picture": "control1.png",
+            "description": "it'sa bras exterior controlhere over"
+          },
+          {
+            "name": "Controle du Bras par l'exterieur111",
+            "picture": "b_exterieur.png",
+            "description": "Controle mutuel en bras dessus-dessous Ouvert"
+          },
+          {
+            "name": "bras dessus-dessous Ouvert",
+            "picture": "1-dessus-de.png",
+            "description": "Controle mutuel en bras dessus-dessous Ouvert"
+          }
+        ],
+        "technique_up": [
+          {
+            "name": "Control Du bras - tirer",
+            "description": "Controle de l’adversaire en passant derriere \n lui apres amenee a terre",
+            "picture": "welcome_logo.jpg"
+          },
+          {
+            "name": "Controle Bras Dessus-Dessous",
+            "description": "Controle de l’adversaire en passant derriere",
+            "picture": "a_t_1.png"
+          },
+          {
+            "name": "Controle Bras Dessus-Dessous",
+            "description": "Controle de l’adversaire en passant derriere\n lui en bras a la volee ",
+            "picture": "a_t_2.jpg"
+          },
+          {
+            "name": "Controle du bras par l’interieur",
+            "description": "Controle de l’adversaire en passant derriere\n lui en bras a la volee",
+            "picture": "a_t_3.png"
+          },
+          {
+            "name": "Controle double bras par dessus",
+            "description": "Controle de l’adversaire en passant derriere\n lui en le poussant a cote",
+            "picture": "a_t_4.png"
+          },
+          {
+            "name": "Controle double bras par dessus",
+            "description": "Controle de l’adversaire en passant derriere\n lui en le poussant a cote",
+            "picture": "a_t_5.png"
+          },
+          {
+            "name": "Controle double bras par dessus",
+            "description": "Controle de l’adversaire en passant derriere\n lui en le poussant a cote",
+            "picture": "a_t_01.png"
+          },
+          {
+            "name": "Decalage arriere",
+            "description": "Pousser l’adversaire arriere en attaquant le bras",
+            "picture": "d_a_11.png"
+          },
+          {
+            "name": "Decalage arriere en ceinture",
+            "description": "Pousser l’adversaire arriere en attaquant la ceinture aprés \n  tirage de bras",
+            "picture": "d_a_44.png"
+          },
+          {
+            "name": "Decalage arriere en ceinture",
+            "description": "Pousser l’adversaire arriere en attaquant la ceinture \n apres controle des bras par l’interieur",
+            "picture": "d_a_55.png"
+          },
+          {
+            "name": "Decalage arriere en ceinture",
+            "description": "Pousser l’adversaire arriere en attaquant la ceinture \n apres controle des bras par dessus",
+            "picture": "d_a_4.png"
+          },
+           {
+            "name": "Decalage arriere en ceinture",
+            "description": "Pousser l’adversaire arriere en attaquant la ceinture \n apres controle des bras par dessus",
+            "picture": "d_a_02.png"
+          },
+           {
+            "name": "Decalage arriere en ceinture",
+            "description": "Pousser l’adversaire arriere en attaquant la ceinture \n apres controle des bras par dessus",
+            "picture": "d_a_03.png"
+          },
+           {
+            "name": "Decalage arriere en ceinture",
+            "description": "Pousser l’adversaire arriere en attaquant la ceinture \n apres controle des bras par dessus",
+            "picture": "d_l_01.png"
+          },
+          {
+            "name": "Decalage arriere en ceinture",
+            "description": "Pousser l’adversaire arriere en attaquant la ceinture \n apres controle des bras par dessus",
+            "picture": "d_l_002.png"
+          },
+           {
+            "name": "Decalage arriere en ceinture",
+            "description": "Pousser l’adversaire arriere en attaquant la ceinture \n apres controle des bras par dessus",
+            "picture": "d_l_02.png"
+          },
+          {
+            "name": "Projection",
+            "description": "Projection de l’adversaire par dessus l’epaule",
+            "picture": "proj_1.png"
+          },
+          {
+            "name": "Projection Assie",
+            "description": "Projection de l’adversaire passant par\n par dessus son epaule",
+            "picture": "proj_2.png"
+          },
+          {
+            "name": "Tour de hanche en Tete",
+            "description": "Projection de l’adversaire au tour de hanche en tete",
+            "picture": "hanche_t.png"
+          },
+          {
+            "name": "Tour de hanche en Tete",
+            "description": "Projection de l’adversaire au tour de hanche en tete",
+            "picture": "hanchee_003.png"
+          },
+          {
+            "name": "Tour de hanche en Tete",
+            "description": "Projection de l’adversaire au tour de hanche en tete",
+            "picture": "hanchee_004.png"
+          },
+          {
+            "name": "Tour de hanche en Tete",
+            "description": "Projection de l’adversaire au tour de hanche en tete",
+            "picture": "hanchee_005.png"
+          },
+          {
+            "name": "Tour de hanche en Tete",
+            "description": "Projection de l’adversaire au tour de hanche en tete",
+            "picture": "hanchee_006.png"
+          },
+          {
+            "name": "Tour de hanche en Tete",
+            "description": "Projection de l’adversaire au tour de hanche en tete",
+            "picture": "hanchee_007.png"
+          },
+          {
+            "name": "Demi-Souplesse en double bras par dessus",
+            "description": "Projection de l’adversaire sur controle de double \n bras par dessus",
+            "picture": "proj_4.png"
+          },
+          {
+            "name": "Tour de hanche en epaule",
+            "description": "Projection de l’adversaire au tour de hanche \n  bras sous l’epaule",
+            "picture": "proj_3.png"
+          },
+          {
+            "name": "Projection en bras-ceinture",
+            "description": "Projection de l’adversaire vers le cote \n a partir du controle bras et ceinture par devant",
+            "picture": "proj_6.png"
+          },
+          {
+            "name": "Projection par dessus la hanche, en bras-ceinture",
+            "description": "Projection de l’adversaire autour  \n  de la hanche a partir du controle bras et ceinture",
+            "picture": "proj_7.png"
+          },
+          {
+            "name": "Projection de cote autour des epaules",
+            "description": "Projection de l’adversaire vers le cote autour des epaules \n a partir du controle bras et ceinture",
+            "picture": "proj_8.png"
+          },
+          {
+            "name": "Projection en bras-desous",
+            "description": "Projection de l’adversaire vers le cote \n a partir du controle des bras par dessus",
+            "picture": "proj_9.png"
+          },
+          {
+            "name": "Projection - Grande Souplesse en pivot",
+            "description": "Projection de l’adversaire vers l’arriere en \n Grande souplesse sur controle bras et tronc en pivotant",
+            "picture": "proj_01.png"
+          },
+          {
+            "name": "Projection - Grande Souplesse en pivot",
+            "description": "Projection de l’adversaire vers l’arriere en \n Grande souplesse sur controle bras et tronc en pivotant",
+            "picture": "proj_02.png"
+          },
+          {
+            "name": "Projection - Grande Souplesse en pivot",
+            "description": "Projection de l’adversaire vers l’arriere en \n Grande souplesse sur controle bras et tronc en pivotant",
+            "picture": "proj_03.png"
+          },
+          {
+            "name": "Projection - Grande Souplesse en pivot",
+            "description": "Projection de l’adversaire vers l’arriere en \n Grande souplesse sur controle bras et tronc en pivotant",
+            "picture": "proj_04.png"
+          },
+          {
+            "name": "Projection - Grande Souplesse en pivot",
+            "description": "Projection de l’adversaire vers l’arriere en \n Grande souplesse sur controle bras et tronc en pivotant",
+            "picture": "proj_05.png"
+          },
+          {
+            "name": "Projection - Grande Souplesse en pivot",
+            "description": "Projection de l’adversaire vers l’arriere en \n Grande souplesse sur controle bras et tronc en pivotant",
+            "picture": "proj_06.png"
+          },
+          {
+            "name": "Projection - Grande Souplesse en pivot",
+            "description": "Projection de l’adversaire vers l’arriere en \n Grande souplesse sur controle bras et tronc en pivotant",
+            "picture": "soup_2.png"
+          },
+          {
+            "name": "Projection - Grande Souplesse",
+            "description": "Projection de l’adversaire vers l’arriere en \n Grande souplesse sur controle bras et tronc par devant",
+            "picture": "soup_1.png"
+          },
+          {
+            "name": "Projection - Grande Souplesse, de cote",
+            "description": "Projection de l’adversaire vers l’arriere en \n Grande souplesse sur controle bras et tronc de cote",
+            "picture": "soup_3.png"
+          },
+          {
+            "name": "Projection - Grande Souplesse",
+            "description": "Projection de l’adversaire vers l’arriere en \n Grande souplesse sur controle des bras par dessous",
+            "picture": "soup_4.png"
+          },
+          {
+            "name": "Projection",
+            "description": "Projection de l’adversaire vers l’arriere en \n souplesse sur controle des bras-tete par devant",
+            "picture": "soup_5.png"
+          },
+          {
+            "name": "Projection",
+            "description": "Projection de l’adversaire vers l’arriere en \n souplesse sur controle des bras-tete par devant",
+            "picture": "soup_01.png"
+          },
+          {
+            "name": "Projection",
+            "description": "Projection de l’adversaire vers l’arriere en \n souplesse sur controle des bras-tete par devant",
+            "picture": "soup_111.png"
+          },
+          {
+            "name": "Projection",
+            "description": "Projection de l’adversaire vers l’arriere en \n souplesse sur controle des bras-tete par devant",
+            "picture": "soup_112.png"
+          },
+          {
+            "name": "Projection",
+            "description": "Projection de l’adversaire vers l’arriere en \n souplesse sur controle des bras-tete par devant",
+            "picture": "soup_113.png"
+          },
+          {
+            "name": "Projection",
+            "description": "Projection de l’adversaire vers l’arriere en \n souplesse sur controle des bras-tete par devant",
+            "picture": "soup_114.png"
+          },
+          {
+            "name": "Projection",
+            "description": "Projection de l’adversaire vers l’arriere en \n souplesse sur controle des bras-tete par devant",
+            "picture": "soup_115.png"
+          },
+          {
+            "name": "other technique",
+            "description": "A move where the wrestler lifts the opponent and throws them backwards over their own head, slamming them into the mat.",
+            "picture": "soup_116.png"
+          }
+        ],
+        "technique_down": [
+          {
+            "name": "Controle de la ceinture  par derrière",
+            "picture": "ceinture.png",
+            "description": "Ceinture de coté en pont"
+          },
+          {
+            "name": "Ceinture de double bras",
+            "picture": "2bras.png",
+            "description": "Ceinture se coté des deux bras "
+          },
+          {
+            "name": "Ceinture á rebours en arrachèe",
+            "picture": "cote.png",
+            "description": "Projection de l'adversaire sur controle de \n la ceinture á rebours"
+          },
+          {
+            "name": "Ceinture á rebour ",
+            "picture": "cote1.png",
+            "description": "Renversement de l'adversaire sur controle de \n la ceinture á rebour"
+          },
+          {
+            "name": "Decalage arriere en ceinture",
+            "description": "Pousser l’adversaire arriere en attaquant la ceinture \n apres controle des bras par dessus",
+            "picture": "cote2.png"
+          },
+          {
+            "name": "Decalage arriere en ceinture",
+            "description": "Pousser l’adversaire arriere en attaquant la ceinture \n apres controle des bras par dessus",
+            "picture": "cote3.png"
+          },
+          {
+            "name": "Decalage arriere en ceinture",
+            "description": "Pousser l’adversaire arriere en attaquant la ceinture \n apres controle des bras par dessus",
+            "picture": "rbour1.png"
+          },
+          {
+            "name": "Decalage arriere en ceinture",
+            "description": "Pousser l’adversaire arriere en attaquant la ceinture \n apres controle des bras par dessus",
+            "picture": "rebour2.png"
+          },
+          {
+            "name": "Renversement arrière",
+            "picture": "bras_neck.png",
+            "description": "Renversement en roulant arriere apes controle de l'adversaire \n bras-et cou"
+          },
+          {
+            "name": "Arrachée du sol",
+            "picture": "arrache.png",
+            "description": "Arrachée de l'adversaire du sol sur controle de la ceinture \n par arriére et grande Souplesse"
+          },
+          {
+            "name": "Arrachée du sol 2 apuis exterieurs",
+            "picture": "arrache33.png",
+            "description": "Arrachée de l'adversaire du sol sur controle de la ceinture \n par arriére et grande Souplesse"
+          },
+          {
+            "name": "Arrachée du sol et demi-Souplesse",
+            "picture": "arrache2.png",
+            "description": "Arrachée de l'adversaire du sol sur controle de la ceinture \n par arriére et demi- Souplesse"
+          },
+          {
+            "name": "Renversement 1",
+            "picture": "1bras_dev.png",
+            "description": "Renversement de l'adversaire après  controle d'un seule' \n bras par devant"
+          },
+          {
+            "name": "Renversement 2",
+            "picture": "bras_dev2.png",
+            "description": "Renversement de l'adversaire après  controle des deux \n bras par devant"
+          },
+          {
+            "name": "Renversement 3",
+            "picture": "pass_dev2.png",
+            "description": "Renversement de l'adversaire après ramassement d'un bras \n en fixant par la tete et  passage devant"
+          },
+          {
+            "name": "Renversement 4",
+            "picture": "pass_dev.png",
+            "description": "Renversement de l'adversaire après ramassement d'un bras \n et passage par devant"
+          },
+          {
+            "name": "Renversement 5",
+            "picture": "renv.png",
+            "description": "Renversement de l'adversaire après ramassement d'un \n bras et passage dessus"
+          },
+          {
+            "name": "Renversement 5",
+            "picture": "arriere.png",
+            "description": "Renversement de l'adversaire après ramassement d'un \n bras et passage dessus"
+          },
+          {
+            "name": "Renversement 5",
+            "picture": "arriere2.png",
+            "description": "Renversement de l'adversaire après ramassement d'un \n bras et passage dessus"
+          }
+        ]
+      }
+    },
+    {
+      "Free Style": {
+        "main_controls": [
+          {
+            "name": "free style m control1",
+            "picture": "proj_1.png",
+            "description": ""
+          },
+          {
+            "name": "free style m control2",
+            "picture": "proj_2.png",
+            "description": "this a description for free style m control2"
+          },
+          {
+            "name": "free style m control3",
+            "picture": "proj_3.png",
+            "description": "this a description for free style m control3"
+          }
+        ],
+        "technique_up": [
+          {
+            "name": "fr styl technique_up 1",
+            "picture": "proj_4.png",
+            "description": "this a description for free style technique_up 1"
+          },
+          {
+            "name": "fr styl technique_up 2",
+            "picture": "proj_5.png",
+            "description": "this a description for free style technique_up 2"
+          },
+          {
+            "name": "fr styl technique_up 3",
+            "picture": "proj_6.png",
+            "description": "this a description for free style technique_up 3"
+          }
+        ],
+        "technique_down": [
+          {
+            "name": "fr styl technique_down1",
+            "picture": "proj_7.png",
+            "description": "this is a description for free style technique_down 1"
+          },
+          {
+            "name": "fr styl technique_down2",
+            "picture": "proj_8.png",
+            "description": "this a description for free style technique_down 2"
+          },
+          {
+            "name": "fr styl technique_down3",
+            "picture": "proj_9.png",
+            "description": "this a description for free style technique_down 3"
+          }
+        ]
+      }
+    }
+  ]
+}
